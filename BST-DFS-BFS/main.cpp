@@ -235,9 +235,13 @@ public:
         int rightHeight = getHeightRecursive(node->right);
 
         if(leftHeight > rightHeight)
+        {
             return leftHeight + 1;
+        }
         else
-            return rightHeight + 1;
+        {
+            return rightHeight + 1
+        }
     }
 
     int getHeightDFS()
@@ -268,10 +272,13 @@ public:
                 q.pop();
 
                 if(current->left != NULL)
+                {
                     q.push(current->left);
-
+                }
                 if(current->right != NULL)
+                {
                     q.push(current->right);
+                }
             }
         }
 
