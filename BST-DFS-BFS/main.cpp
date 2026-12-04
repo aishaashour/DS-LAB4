@@ -240,7 +240,7 @@ public:
         }
         else
         {
-            return rightHeight + 1
+            return rightHeight + 1;
         }
     }
 
